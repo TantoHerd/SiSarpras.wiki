@@ -138,10 +138,11 @@ Sistem memiliki 4 role utama. Admin dapat menambahkan user melalui menu Manajeme
 ## 5. Panduan Penggunaan Fitur (Berdasarkan Role)
 
 **5.1 Admin (Full Akses)**
-    A. Master Data (Kategori, Lokasi, Supplier, Sumber Dana, Satuan)
-        1. Buka menu Master Data di sidebar.
-        2. Anda bisa menambah, mengedit, atau menghapus data.
-        3. Catatan Penting: Data master (seperti Kategori dan Satuan) tidak bisa dihapus jika sudah dipakai oleh barang.
+
+1.  Master Data (Kategori, Lokasi, Supplier, Sumber Dana, Satuan)
+    - Buka menu Master Data di sidebar.
+    - Anda bisa menambah, mengedit, atau menghapus data.
+    - Catatan Penting: Data master (seperti Kategori dan Satuan) tidak bisa dihapus jika sudah dipakai oleh barang.
    
     B. Import Data (Excel)
         1. Buka menu Manajemen User atau Data Barang.
