@@ -155,8 +155,7 @@ Sistem memiliki 4 role utama. Admin dapat menambahkan user melalui menu Manajeme
         1. Buka menu Pengaturan. Di sini Anda bisa mengubah logo, tanda tangan kepsek, dan pengaturan denda.
 
 **5.2 Petugas Sarpras (Operasional)**
-
-    A. Penerimaan Barang (Receiving)
+    A. Master Data (Kategori, Lokasi, Supplier, Sumber Dana, Satuan)
     Digunakan saat sekolah membeli/menerima barang baru dari supplier.
         1. Buka menu Penerimaan Barang → klik Penerimaan Baru.
         2. Isi Tanggal, Supplier, dan No. Invoice (opsional).
@@ -169,28 +168,28 @@ Sistem memiliki 4 role utama. Admin dapat menambahkan user melalui menu Manajeme
 
     B. Stok Opname (Audit Fisik)
     Digunakan untuk mencocokkan stok sistem dengan stok fisik di gudang.
-        1. Buka menu Stok Opname → Buka Sesi Baru.
-        2. Pilih Lokasi/Gudang yang ingin dihitung.
-        3. Sistem akan menampilkan daftar barang beserta stok sistem.
-        4. Masukkan Stok Fisik (jumlah asli di lapangan).
-        5. Sistem akan menghitung selisihnya secara otomatis. Klik Selesaikan & Koreksi Stok untuk menyimpan.
-        6. Stok sistem akan disesuaikan dan tercatat sebagai "Penyesuaian" di pergerakan stok.
+        7. Buka menu Stok Opname → Buka Sesi Baru.
+        8. Pilih Lokasi/Gudang yang ingin dihitung.
+        9. Sistem akan menampilkan daftar barang beserta stok sistem.
+        10. Masukkan Stok Fisik (jumlah asli di lapangan).
+        11. Sistem akan menghitung selisihnya secara otomatis. Klik Selesaikan & Koreksi Stok untuk menyimpan.
+        12. Stok sistem akan disesuaikan dan tercatat sebagai "Penyesuaian" di pergerakan stok.
 
     C. Pergerakan Stok (Mutasi)
-        1. Buka menu Pergerakan Stok.
-        2. Di sini Anda bisa melihat log semua barang masuk (dari penerimaan/opname) dan barang keluar (dari permintaan BHP).
-        3. Gunakan filter tanggal di bagian bawah untuk melihat mutasi dalam periode tertentu.
+        13. Buka menu Pergerakan Stok.
+        14. Di sini Anda bisa melihat log semua barang masuk (dari penerimaan/opname) dan barang keluar (dari permintaan BHP).
+        15. Gunakan filter tanggal di bagian bawah untuk melihat mutasi dalam periode tertentu.
 
     D. Permintaan BHP
-        1. Buka menu Permintaan BHP.
-        2. Jika ada permintaan dari portal, statusnya akan masuk ke sini.
-        3. Klik detail, lalu klik Setujui (stok otomatis berkurang) atau Tolak (dengan alasan).
+        16. Buka menu Permintaan BHP.
+        17. Jika ada permintaan dari portal, statusnya akan masuk ke sini.
+        18. Klik detail, lalu klik Setujui (stok otomatis berkurang) atau Tolak (dengan alasan).
 
     E. Cetak Label Massal
-        1. Buka menu Data Barang.
-        2. Centang beberapa barang yang ingin dicetak.
-        3. Klik tombol Cetak Label Massal yang muncul di atas tabel.
-        4. Halaman print otomatis terbuka (ukuran A4, 18 label per halaman) lengkap dengan QR Code dan logo sekolah.
+        19. Buka menu Data Barang.
+        20. Centang beberapa barang yang ingin dicetak.
+        21. Klik tombol Cetak Label Massal yang muncul di atas tabel.
+        22. Halaman print otomatis terbuka (ukuran A4, 18 label per halaman) lengkap dengan QR Code dan logo sekolah.
 
 **5.3 Kepala Sekolah (Monitoring)**
 
@@ -212,9 +211,9 @@ Kepala sekolah hanya memiliki akses ke Dashboard dan Laporan.
         3. Klik Ajukan Peminjaman. Tunggu petugas menyetujui.
         4. Cek status di menu Riwayat Pinjam.
     B. Permintaan BHP (Alat Tulis/Bahan)
-        1. Buka menu Permintaan BHP.
-        2. Pilih barang (bisa lebih dari satu), isi jumlah, dan keperluan.
-        3. Ajukan. Karena BHP tidak perlu approval, stok akan langsung berkurang dan Anda bisa mengambilnya di ruang sarpras.
+        5. Buka menu Permintaan BHP.
+        6. Pilih barang (bisa lebih dari satu), isi jumlah, dan keperluan.
+        7. Ajukan. Karena BHP tidak perlu approval, stok akan langsung berkurang dan Anda bisa mengambilnya di ruang sarpras.
 
 **5.5 Portal Publik (Siswa & Guru)**
 
