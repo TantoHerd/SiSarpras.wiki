@@ -144,18 +144,19 @@ Sistem memiliki 4 role utama. Admin dapat menambahkan user melalui menu Manajeme
     - Anda bisa menambah, mengedit, atau menghapus data.
     - Catatan Penting: Data master (seperti Kategori dan Satuan) tidak bisa dihapus jika sudah dipakai oleh barang.
    
-    B. Import Data (Excel)
-        1. Buka menu Manajemen User atau Data Barang.
-        2. Klik tombol Import Excel.
-        3. Unduh Template yang disediakan.
-        4. Buka Sheet "Petunjuk" di file Excel untuk melihat daftar referensi (Kategori, Lokasi, Satuan) yang valid.
-        5. Isi data di Sheet "Data Import", lalu unggah kembali.
-        6. Tips: Jika ada baris yang gagal, sistem akan menampilkan alasannya di kotak kuning.
+2. Import Data (Excel)
+    - Buka menu Manajemen User atau Data Barang.
+    - Klik tombol Import Excel.
+    - Unduh Template yang disediakan.
+    - Buka Sheet "Petunjuk" di file Excel untuk melihat daftar referensi (Kategori, Lokasi, Satuan) yang valid.
+    - Isi data di Sheet "Data Import", lalu unggah kembali.
+    - Tips: Jika ada baris yang gagal, sistem akan menampilkan alasannya di kotak kuning.
 
-    C. Pengaturan Sistem
-        1. Buka menu Pengaturan. Di sini Anda bisa mengubah logo, tanda tangan kepsek, dan pengaturan denda.
+3. Pengaturan Sistem
+    - Buka menu Pengaturan. Di sini Anda bisa mengubah logo, tanda tangan kepsek, dan pengaturan denda.
 
 **5.2 Petugas Sarpras (Operasional)**
+
     A. Master Data (Kategori, Lokasi, Supplier, Sumber Dana, Satuan)
     Digunakan saat sekolah membeli/menerima barang baru dari supplier.
         1. Buka menu Penerimaan Barang → klik Penerimaan Baru.
