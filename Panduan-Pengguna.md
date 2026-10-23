@@ -254,19 +254,19 @@ Desain Sistem
 
 ## 7. Troubleshooting (Masalah Umum)
 
-Q: Muncul error 419 Page Expired saat submit form.
-A: Ini terjadi karena session kedaluwarsa. Solusi: Jalankan php artisan optimize:clear, lalu refresh browser (Ctrl+Shift+R).
+- Q: Muncul error 419 Page Expired saat submit form.
+- A: Ini terjadi karena session kedaluwarsa. Solusi: Jalankan php artisan optimize:clear, lalu refresh browser (Ctrl+Shift+R).
 
-Q: Data tidak tersimpan padahal form sudah diisi.
-A: Periksa apakah ada pesan error merah di atas form. Jika tidak ada, cek storage/logs/laravel.log untuk melihat error database (misalnya ada kolom yang wajib diisi).
+- Q: Data tidak tersimpan padahal form sudah diisi.
+- A: Periksa apakah ada pesan error merah di atas form. Jika tidak ada, cek storage/logs/laravel.log untuk melihat error database (misalnya ada kolom yang wajib diisi).
 
-Q: Import Excel gagal, semua baris dilewati.
-A: Pastikan ejaan Kategori, Lokasi, dan Satuan di Excel sama persis dengan yang ada di Master Data (perhatikan huruf besar/kecil dan spasi). Lihat Sheet "Petunjuk" di template Excel.
+- Q: Import Excel gagal, semua baris dilewati.
+- A: Pastikan ejaan Kategori, Lokasi, dan Satuan di Excel sama persis dengan yang ada di Master Data (perhatikan huruf besar/kecil dan spasi). Lihat Sheet "Petunjuk" di template Excel.
 
-Q: Stok tidak bertambah setelah Penerimaan Barang.
-A: Pastikan saat menyimpan penerimaan, tidak ada pesan error. Cek juga di menu Pergerakan Stok, apakah log "Masuk" tercatat.
+- Q: Stok tidak bertambah setelah Penerimaan Barang.
+- A: Pastikan saat menyimpan penerimaan, tidak ada pesan error. Cek juga di menu Pergerakan Stok, apakah log "Masuk" tercatat.
 
-Q: Waktu di sistem tidak sesuai (selisih jam).
-A: Buka .env, pastikan APP_TIMEZONE=Asia/Jakarta. Lalu jalankan php artisan config:clear.
+- Q: Waktu di sistem tidak sesuai (selisih jam).
+- A: Buka .env, pastikan APP_TIMEZONE=Asia/Jakarta. Lalu jalankan php artisan config:clear.
 
 ---
